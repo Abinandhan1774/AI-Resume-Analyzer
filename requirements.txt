@@ -1,0 +1,11 @@
+cd E:\AI-Resume-Analyzer
+
+@"
+streamlit
+pypdf
+pandas
+scikit-learn
+plotly
+"@ | Set-Content requirements.txt
+
+code requirements.txt
